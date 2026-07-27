@@ -15,7 +15,6 @@ Here, you'll find my personal projects, open-source contributions, and maybe eve
 - 🏢 Deploying a Monolith Server with Docker Quickly and Easily
 - 🌐 Building a Virtual Data Center for Automated VPS Services for Website Hosting
 - 🚀 Self-hosted AI server on VPS
-- ☕ Perfecting my pour-over technique
 
 📫 Connect with Me
 - 📷 Instagram : https://www.instagram.com/kyra.novaa/
