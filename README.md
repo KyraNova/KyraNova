@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="KyraNova — System Administrator · DevOps" width="100%" />
+<img src="./assets/banner.svg" alt="Kyraa — System Administrator · DevOps" width="100%" />
 
 <a href="https://github.com/KyraNova?tab=repositories">
   <img src="https://img.shields.io/badge/REPOSITORIES-1b2a4a?style=for-the-badge&logo=github&logoColor=9fe8ff" alt="Repositories" />
 </a>
-<img src="https://img.shields.io/badge/SELF--HOSTED-1b2a4a?style=for-the-badge&logo=linux&logoColor=9fe8ff" alt="Self-hosted" />
-<img src="https://img.shields.io/badge/DEVOPS-1b2a4a?style=for-the-badge&logo=docker&logoColor=9fe8ff" alt="DevOps" />
 
 </div>
 
@@ -34,7 +32,7 @@ func main() {
 		Role:      "System Administrator",
 		Location:  "Indonesia",
 		Education: "Informatics Student",
-		Focus:     []string{"Linux", "Networking", "Go", "Python", "Web Development"},
+		Focus:     []string{"Linux", "Networking", "Web Development", "Python"},
 		SelfHosted: []string{
 			"Monolith server with Docker",
 			"Virtual data center for automated VPS",
