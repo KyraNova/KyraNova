@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#111a33"/>
+      <stop offset="1" stop-color="#1b2a4a"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9fe8ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#9fe8ff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#9fe8ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#ice)"/>
+  <g stroke="#7fd7ff" stroke-opacity="0.18" stroke-width="1.5" fill="none">
+    <path d="M980 40 l60 0 40 40 0 60 -40 40 -60 0 -40 -40 0 -60 z"/>
+    <path d="M1080 160 l40 0 26 26 0 40 -26 26 -40 0 -26 -26 0 -40 z"/>
+    <path d="M930 190 l34 0 22 22 0 34 -22 22 -34 0 -22 -22 0 -34 z"/>
+  </g>
+  <g stroke="#bfefff" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round">
+    <path d="M1010 70 v80 M980 90 l60 40 M1040 90 l-60 40"/>
+    <path d="M1100 190 v60 M1080 205 l40 30 M1120 205 l-40 30"/>
+  </g>
+  <g fill="#e6f7ff" font-family="'Segoe UI',Ubuntu,sans-serif">
+    <text x="64" y="118" font-size="54" font-weight="700" letter-spacing="2" fill="#ffffff">KyraNova</text>
+    <text x="66" y="162" font-size="22" fill="#9fe8ff" letter-spacing="6">SYSTEM ADMINISTRATOR · DEVOPS</text>
+    <text x="66" y="206" font-size="18" fill="#aab8d4">Informatics Student · Linux · Go · Python · Self-hosted</text>
+    <text x="66" y="252" font-size="17" fill="#7f92b5" font-style="italic">"Dendam ini akan kuingat." — Eula Lawrence</text>
+  </g>
+  <rect x="0" y="296" width="1200" height="4" fill="url(#shine)"/>
+</svg>
