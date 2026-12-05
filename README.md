@@ -18,26 +18,20 @@ package main
 import "fmt"
 
 type Profile struct {
-	Name       string
-	Role       string
-	Location   string
-	Education  string
-	Focus      []string
-	SelfHosted []string
+	Name      string
+	Role      string
+	Location  string
+	Education string
+	Focus     []string
 }
 
 func main() {
 	kyra := Profile{
 		Name:      "Kyraaa",
 		Role:      "System Administrator",
-		Location:  "Indonesia",
+		Location:  "Jakarta Barat",
 		Education: "Informatics Student",
-		Focus:     []string{"Linux", "Networking", "Web Development", "Python"},
-		SelfHosted: []string{
-			"Monolith server with Docker",
-			"Virtual data center for automated VPS",
-			"AI inference server on VPS",
-		},
+		Focus:     []string{"Virtualization", "Orchestration", "Containerization", "Infrastructure", "Automation"},
 	}
 
 	fmt.Printf("%s — %s, %s\n", kyra.Name, kyra.Role, kyra.Education)
